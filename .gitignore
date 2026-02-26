@@ -1,0 +1,26 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+.env
+*.log
+
+# Data / runtime
+input/
+output/
+files1/
+dedup/
+backup/
+logs/
+*.zip
+*.csv
+test_catalog*.csv
+
+# IDE
+.idea/
+.vscode/
+*.swp
